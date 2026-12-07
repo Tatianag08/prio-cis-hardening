@@ -1,0 +1,21 @@
+fase,host,rep,I2_puertos_abiertos,I3_servicios_con_version,I4_debilidades,debilidades,puertos_abiertos,duracion_s
+LB,UBU,1,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,30.46
+LB,UBU,2,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,40.1
+LB,UBU,3,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,33.84
+LB,UBU,4,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,40.68
+LB,UBU,5,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,40.14
+LB,UBU,6,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,40.26
+LB,UBU,7,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,39.3
+LB,UBU,8,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,39.25
+LB,UBU,9,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,36.47
+LB,UBU,10,3,3,3,W2 W3 W7,tcp/22 tcp/139 tcp/445,34.63
+LB,WIN,1,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,160.94
+LB,WIN,2,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,160.5
+LB,WIN,3,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,160.88
+LB,WIN,4,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,160.17
+LB,WIN,5,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,159.88
+LB,WIN,6,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,160.18
+LB,WIN,7,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,159.87
+LB,WIN,8,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,159.95
+LB,WIN,9,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,159.83
+LB,WIN,10,7,1,5,W2 W3 W4 W5 W8,tcp/135 tcp/139 tcp/445 tcp/3389 tcp/5985 tcp/49669 udp/137,159.08

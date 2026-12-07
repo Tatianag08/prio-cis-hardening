@@ -1,0 +1,21 @@
+fase,host,rep,I2_puertos_abiertos,I3_servicios_con_version,I4_debilidades,debilidades,puertos_abiertos,duracion_s
+POST,UBU,1,2,2,0,,tcp/22 tcp/445,157.36
+POST,UBU,2,2,2,0,,tcp/22 tcp/445,159.62
+POST,UBU,3,2,2,0,,tcp/22 tcp/445,156.49
+POST,UBU,4,2,2,0,,tcp/22 tcp/445,158.33
+POST,UBU,5,2,2,0,,tcp/22 tcp/445,154.8
+POST,UBU,6,2,2,0,,tcp/22 tcp/445,157.68
+POST,UBU,7,2,2,0,,tcp/22 tcp/445,155.86
+POST,UBU,8,2,2,0,,tcp/22 tcp/445,152.71
+POST,UBU,9,2,2,0,,tcp/22 tcp/445,155.42
+POST,UBU,10,2,2,0,,tcp/22 tcp/445,159.02
+POST,WIN,1,2,0,2,W4 W5,tcp/445 tcp/3389,157.67
+POST,WIN,2,2,0,2,W4 W5,tcp/445 tcp/3389,162.44
+POST,WIN,3,2,0,2,W4 W5,tcp/445 tcp/3389,156.11
+POST,WIN,4,2,0,2,W4 W5,tcp/445 tcp/3389,158.35
+POST,WIN,5,2,0,2,W4 W5,tcp/445 tcp/3389,158.13
+POST,WIN,6,2,0,2,W4 W5,tcp/445 tcp/3389,159.85
+POST,WIN,7,2,0,2,W4 W5,tcp/445 tcp/3389,156.46
+POST,WIN,8,2,0,2,W4 W5,tcp/445 tcp/3389,156.84
+POST,WIN,9,2,0,2,W4 W5,tcp/445 tcp/3389,159.49
+POST,WIN,10,2,0,2,W4 W5,tcp/445 tcp/3389,156.66
