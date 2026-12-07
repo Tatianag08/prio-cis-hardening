@@ -1,0 +1,8 @@
+# Evidencia pesada / temporal
+*.vdi
+*.iso
+*.tmp
+__pycache__/
+*.pyc
+# Capturas que puedan contener credenciales (revisar antes de subir)
+*_password*.png
